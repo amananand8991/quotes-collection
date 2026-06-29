@@ -1,0 +1,235 @@
+\begin{thebibliography}{10}
+
+\bibitem{Neto2009review}
+A.~H. Castro~Neto, F.~Guinea, N.~M.~R. Peres, K.~S. Novoselov, and A.~K. Geim.
+\newblock {The electronic properties of graphene}.
+\newblock {\em Rev. Mod. Phys.}, 81:109--162, Jan 2009.
+
+\bibitem{Hasan2021}
+M.~Zahid Hasan, Guoqing Chang, Ilya Belopolski, Guang Bian, Su-Yang Xu, and
+  Jia-Xin Yin.
+\newblock {Weyl, Dirac and high-fold chiral fermions in topological quantum
+  matter}.
+\newblock {\em Nature Reviews Materials}, 6(9):784--803, 2021.
+
+\bibitem{Klitzing1980}
+K.~v. Klitzing, G.~Dorda, and M.~Pepper.
+\newblock {New Method for High-Accuracy Determination of the Fine-Structure
+  Constant Based on Quantized Hall Resistance}.
+\newblock {\em Phys. Rev. Lett.}, 45:494--497, Aug 1980.
+
+\bibitem{Laughlin1981}
+R.~B. Laughlin.
+\newblock {Quantized Hall conductivity in two dimensions}.
+\newblock {\em Phys. Rev. B}, 23:5632(R)--5633(R), May 1981.
+
+\bibitem{TKNN1982}
+D.~J. Thouless, M.~Kohmoto, M.~P. Nightingale, and M.~den Nijs.
+\newblock {Quantized Hall Conductance in a Two-Dimensional Periodic Potential}.
+\newblock {\em Phys. Rev. Lett.}, 49:405--408, Aug 1982.
+
+\bibitem{Haldane1988}
+F.~D.~M. Haldane.
+\newblock Model for a quantum hall effect without landau levels:
+  Condensed-matter realization of the "parity anomaly".
+\newblock {\em Phys. Rev. Lett.}, 61:2015--2018, Oct 1988.
+
+\bibitem{Kane2005QSH}
+C.~L. Kane and E.~J. Mele.
+\newblock {Quantum Spin Hall Effect in Graphene}.
+\newblock {\em Phys. Rev. Lett.}, 95:226801, Nov 2005.
+
+\bibitem{Kane2005}
+C.~L. Kane and E.~J. Mele.
+\newblock {${Z}_{2}$ Topological Order and the Quantum Spin Hall Effect}.
+\newblock {\em Phys. Rev. Lett.}, 95:146802, Sep 2005.
+
+\bibitem{Bernevig2006}
+B.~Andrei Bernevig, Taylor~L. Hughes, and Shou-Cheng Zhang.
+\newblock {Quantum} {Spin} {Hall} {Effect} and {Topological} {Phase}
+  {Transition} in {HgTe} {Quantum} {Wells}.
+\newblock {\em Science}, 314(5806):1757--1761, December 2006.
+
+\bibitem{Konig2007}
+Markus K\"{o}nig, Steffen Wiedmann, Christoph Br\"{u}ne, Andreas Roth, Hartmut
+  Buhmann, Laurens~W. Molenkamp, Xiao-Liang Qi, and Shou-Cheng Zhang.
+\newblock {Quantum} {Spin} {Hall} {Insulator} {State} in {HgTe} {Quantum}
+  {Wells}.
+\newblock {\em Science}, 318(5851):766--770, November 2007.
+
+\bibitem{Fu2007}
+Liang Fu, C.~L. Kane, and E.~J. Mele.
+\newblock Topological insulators in three dimensions.
+\newblock {\em Phys. Rev. Lett.}, 98:106803, Mar 2007.
+
+\bibitem{Hasan_kane_TI_Colloquium}
+M.~Z. Hasan and C.~L. Kane.
+\newblock {Colloquium: Topological insulators}.
+\newblock {\em Rev. Mod. Phys.}, 82:3045--3067, Nov 2010.
+
+\bibitem{Ludwig2016}
+Andreas W~W Ludwig.
+\newblock {Topological phases: classification of topological insulators and
+  superconductors of non-interacting fermions, and beyond}.
+\newblock {\em Physica Scripta}, 2016(T168):014001, dec 2015.
+
+\bibitem{XieChen2013}
+Xie Chen, Zheng-Cheng Gu, Zheng-Xin Liu, and Xiao-Gang Wen.
+\newblock {Symmetry protected topological orders and the group cohomology of
+  their symmetry group}.
+\newblock {\em Phys. Rev. B}, 87:155114, Apr 2013.
+
+\bibitem{XieChen2012}
+Xie Chen, Zheng-Cheng Gu, Zheng-Xin Liu, and Xiao-Gang Wen.
+\newblock {Symmetry-Protected Topological Orders in Interacting Bosonic
+  Systems}.
+\newblock {\em Science}, 338(6114):1604--1606, 2012.
+
+\bibitem{SRFL-PRB}
+Andreas~P. Schnyder, Shinsei Ryu, Akira Furusaki, and Andreas W.~W. Ludwig.
+\newblock {Classification of topological insulators and superconductors in
+  three spatial dimensions}.
+\newblock {\em Phys. Rev. B}, 78:195125, Nov 2008.
+
+\bibitem{SRFL-IOP}
+Shinsei Ryu, Andreas~P Schnyder, Akira Furusaki, and Andreas W~W Ludwig.
+\newblock {{Topological} insulators and superconductors: tenfold way and
+  dimensional hierarchy}.
+\newblock {\em New Journal of Physics}, 12(6):065010, June 2010.
+
+\bibitem{Kitaev2009}
+Alexei Kitaev.
+\newblock {Periodic table for topological insulators and superconductors}.
+\newblock {\em AIP Conference Proceedings}, 1134(1):22--30, 05 2009.
+
+\bibitem{Ryu2012}
+Shinsei Ryu, Joel~E. Moore, and Andreas W.~W. Ludwig.
+\newblock {Electromagnetic and gravitational responses and anomalies in
+  topological insulators and superconductors}.
+\newblock {\em Phys. Rev. B}, 85:045104, Jan 2012.
+
+\bibitem{Fu2011}
+Liang Fu.
+\newblock {Topological Crystalline Insulators}.
+\newblock {\em Phys. Rev. Lett.}, 106:106802, Mar 2011.
+
+\bibitem{Bradlyn2017}
+Barry Bradlyn, L.~Elcoro, Jennifer Cano, M.~G. Vergniory, Zhijun Wang,
+  C.~Felser, M.~I. Aroyo, and B.~Andrei Bernevig.
+\newblock {Topological Quantum Chemistry}.
+\newblock {\em Nature}, 547(7663):298–305, Jul 2017.
+
+\bibitem{Po2017}
+Hoi~Chun Po, Ashvin Vishwanath, and Haruki Watanabe.
+\newblock {{Symmetry-based} indicators of band topology in the 230 space
+  groups}.
+\newblock {\em Nat. Commun.}, 8(1):50, June 2017.
+
+\bibitem{Berry1984}
+Michael~Victor Berry.
+\newblock {{Quantal} phase factors accompanying adiabatic changes}.
+\newblock {\em Proceedings of the Royal Society of London. A. Mathematical and
+  Physical Sciences}, 392(1802):45--57, March 1984.
+
+\bibitem{Vanderbilt2018}
+David Vanderbilt.
+\newblock {\em {Berry} {Phases} in {Electronic} {Structure} {Theory}:
+  {Electric} {Polarization}, {Orbital} {Magnetization} and {Topological}
+  {Insulators}}.
+\newblock Cambridge University Press, October 2018.
+
+\bibitem{Bernevig_book_2013}
+B.~Andrei Bernevig.
+\newblock {\em {Topological} {Insulators} and {Topological} {Superconductors}}.
+\newblock Princeton University Press, December 2013.
+
+\bibitem{Balatsky2014}
+T.O. Wehling, A.M. Black-Schaffer, and A.V. Balatsky.
+\newblock {Dirac materials}.
+\newblock {\em Advances in Physics}, 63(1):1--76, 2014.
+
+\bibitem{Pop2012}
+Eric Pop, Vikas Varshney, and Ajit~K. Roy.
+\newblock Thermal properties of graphene: Fundamentals and applications.
+\newblock {\em MRS Bulletin}, 37(12):1273--1281, 2012.
+
+\bibitem{Geim2007}
+A.~K. Geim and K.~S. Novoselov.
+\newblock {The rise of graphene}.
+\newblock {\em Nature Materials}, 6(3):183--191, 2007.
+
+\bibitem{itzykson2006quantum}
+C.~Itzykson and J.-B. Zuber.
+\newblock {\em {Quantum Field Theory}}.
+\newblock Dover Publications, Mineola, NY, 2006.
+
+\bibitem{Lee1985}
+Patrick~A. Lee and T.~V. Ramakrishnan.
+\newblock {Disordered electronic systems}.
+\newblock {\em Rev. Mod. Phys.}, 57:287--337, Apr 1985.
+
+\bibitem{novoselov2004electric}
+K.~S. Novoselov, A.~K. Geim, S.~V. Morozov, D.~Jiang, Y.~Zhang, S.~V. Dubonos,
+  I.~V. Grigorieva, and A.~A. Firsov.
+\newblock {Electric Field Effect in Atomically Thin Carbon Films}.
+\newblock {\em Science (New York, N.Y.)}, 306(5696):666--669, 2004.
+
+\bibitem{Xia2009}
+Y.~Xia, D.~Qian, D.~Hsieh, L.~Wray, A.~Pal, H.~Lin, A.~Bansil, D.~Grauer, Y.~S.
+  Hor, R.~J. Cava, and M.~Z. Hasan.
+\newblock {Observation of a large-gap topological-insulator class with a single
+  Dirac cone on the surface}.
+\newblock {\em Nature Physics}, 5(6):398--402, 2009.
+
+\bibitem{Shen2017_book}
+Shun-Qing Shen.
+\newblock {\em {Topological} {Insulators}: {Dirac} {Equation} in {Condensed}
+  {Matter}}.
+\newblock Springer Singapore, 2017.
+
+\bibitem{Vishwanath_Weyl_review}
+N.~P. Armitage, E.~J. Mele, and Ashvin Vishwanath.
+\newblock {Weyl and Dirac semimetals in three-dimensional solids}.
+\newblock {\em Rev. Mod. Phys.}, 90:015001, Jan 2018.
+
+\bibitem{Murakami2014}
+Ryo Okugawa and Shuichi Murakami.
+\newblock {Dispersion of Fermi arcs in Weyl semimetals and their evolutions to
+  Dirac cones}.
+\newblock {\em Phys. Rev. B}, 89:235315, Jun 2014.
+
+\bibitem{Ong2020}
+N.~P. Ong and Sihang Liang.
+\newblock {{Review of experiments on the chiral anomaly in Dirac-Weyl
+  semimetals}}.
+\newblock {\em Nature Rev. Phys.}, 3:394, 2021.
+
+\bibitem{yang2022quantum}
+Min-Xue Yang, Wei Luo, and Wei Chen.
+\newblock {Quantum transport in topological nodal-line semimetals}.
+\newblock {\em Advances in Physics: X}, 7(1):2065216, 2022.
+
+\bibitem{Schnyder2016}
+Y.-H. Chan, Ching-Kai Chiu, M.~Y. Chou, and Andreas~P. Schnyder.
+\newblock {${\mathrm{Ca}}_{3}{\mathrm{P}}_{2}$ and other topological semimetals
+  with line nodes and drumhead surface states}.
+\newblock {\em Phys. Rev. B}, 93:205132, May 2016.
+
+\bibitem{Fu2019}
+B.~B. Fu, C.~J. Yi, T.~T. Zhang, M.~Caputo, J.~Z. Ma, X.~Gao, B.~Q. Lv, L.~Y.
+  Kong, Y.~B. Huang, P.~Richard, M.~Shi, V.~N. Strocov, C.~Fang, H.~M. Weng,
+  Y.~G. Shi, T.~Qian, and H.~Ding.
+\newblock {Dirac nodal surfaces and nodal lines in $\mathrm{ZrSiS}$}.
+\newblock {\em Science Advances}, 5(5):eaau6459, 2019.
+
+\bibitem{Bian2016}
+Guang Bian, Tay-Rong Chang, Raman Sankar, Su-Yang Xu, Hao Zheng, Titus Neupert,
+  Ching-Kai Chiu, Shin-Ming Huang, Guoqing Chang, Ilya Belopolski, Daniel~S.
+  Sanchez, Madhab Neupane, Nasser Alidoust, Chang Liu, BaoKai Wang, Chi-Cheng
+  Lee, Horng-Tay Jeng, Chenglong Zhang, Zhujun Yuan, Shuang Jia, Arun Bansil,
+  Fangcheng Chou, Hsin Lin, and M.~Zahid Hasan.
+\newblock {Topological nodal-line fermions in spin-orbit metal
+  $\mathrm{PbTaSe}_2$}.
+\newblock {\em Nature Communications}, 7(1):10556, 2016.
+
+\end{thebibliography}

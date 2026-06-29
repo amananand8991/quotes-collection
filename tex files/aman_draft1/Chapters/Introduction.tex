@@ -1,0 +1,450 @@
+\chapter{Introduction}
+
+The discovery of the Quantum Hall Effect (QHE) in 1980 by Klitzing, Dorda, and Pepper~\cite{Klitzing1980} was the start of topological phenomena arising in condensed matter physics. In QHE, when a 2D electron gas (2DEG) was subjected to strong magnetic fields (around 15~T), at low temperatures (around 1.5~K), the Hall conductance is found to be quantized with very high precision:
+\begin{equation}
+    \sigma_{xy} = \nu \frac{e^2}{h}, \quad \nu \in \mathbb{Z}^+
+\end{equation}
+where $\nu$ is an integer, $e$ is the charge of electron, and $h$ is the Planck's constant. This quantization was found to be extremely robust, i.e., independent of sample geometry, disorder, or microscopic details, suggesting a topological origin. From quantum mechanics, we know that when a 2DEG is subjected to a magnetic field, it leads to a quantization of energy levels, with equal spacing as $\hbar \omega_c$, with $\omega_c = \tfrac{eB}{m}$ being the cyclotron frequency. It turns out that the $\nu$ here is precisely the number of occupied Landau levels, at a given Fermi energy. Laughlin's 1981~\cite{Laughlin1981} gauge invariant argument provided an explanation as to why this quantization was robust-- because threading a magnetic flux $(h/e)$ required an integer number of electrons to move from one edge to the other. 
+
+The relation of $\nu$ to a topological invariant of occupied bands, valid within band theory and not merely for free electrons, was established by Thouless, Kohmoto, Nightingale and den Nijs (TKNN) in 1982~\cite{TKNN1982}. TKNN showed that the Hall conductance follows:
+\begin{equation}
+    \sigma_{xy} =\frac{e^2}{h}\sum_{n \in \mathrm{occ}}C_n, \quad \txt{with}\quad C_n = \frac{1}{2\pi}\int_{\txt{BZ}} d^2 \bm{k} \;\bfs{\nabla} \times \bm{\sty{A}}_n
+\end{equation}
+where $C_n$ are the integers known as Chern numbers associated with the $n$-th band, and $\bm{\sty{A}}_n$ is the Berry connection, discussed further in Sections~\ref{ch1:sec3} and~\ref{ch1:sec4}. 2D gapped Hamiltonians (Hamiltonians in which there is always a gap between conduction and valence bands) can be classified topologically based on the number of equivalence classes the Bloch Hamiltonian $\sty{H}(\bm{k})$ can be continuously deformed to without closing the gap. These classes are denoted by the Chern invariant $C_n \in \mathbb{Z}$, with the sum of Chern invariants of the occupied band being called the Chern number $C = \sum_{n \in \mathrm{occ}}C_n$. The Chern number doesn't change under smooth variations of the Hamiltonian, indicating its topological nature, which manifests as the robustness of the Hall conductivity quantization.
+
+Haldane 1988~\cite{Haldane1988}, considered a 2D toy model of graphene with spinless electrons (or fully spin-polarised electrons) in a periodic magnetic field with zero net flux through each unit cell. He showed that what is essential for QHE isn't a constant magnetic field, or a non-zero flux through the unit cell. Instead, QHE can arise from the topological properties of electronic bands when the time-reversal symmetry is broken. We will see the time-reversal symmetry (TRS) and inversion symmetry in Graphene in Section~\ref{ch1:sec4} in detail. The presence of TRS implies zero Hall conductivity, as the current changes direction whereas the electric field doesn't, implying the Hall conductivity has to be zero $(J_{i} = \sigma_{ij}E_j \to -J_{i} = \sigma_{ij}E_j \implies \sigma_{ij}=0)$. Kane and Mele 2005~\cite{Kane2005QSH}, generalized the Haldane model by adding spins along with intrinsic spin-orbit coupling (SOC) terms in the Hamiltonian.  Without the Rashba term in SOC, we can view the resulting Hamiltonian as two time-reversed copies of the Haldane model. We can associate Chern numbers $C^{\uparrow} = - C^{\downarrow} = 1$, making the net Chern number $C = C^{\uparrow} + C^{\downarrow} = 0$ of  TRS invariant system. In this system the total charge Hall conductivity vanishes, but the spin Hall conductivity is quantized: \begin{equation}
+ \sigma_{xy}^{s} = \frac{e}{4\pi}\left(C^{\uparrow}- C^{\downarrow}  \right) = \frac{e}{2\pi}.
+\end{equation}
+ This is the Quantum Spin Hall Effect (QSHE). It was further identified that these systems have an associated $\mathbb{Z}_2$ invariant~\cite{Kane2005} which makes them robust and counter-propagating edge modes with spin-momenta locking. These edge modes are robust to perturbations obeying TRS, like scattering from non-magnetic impurities.
+
+ The QSHE and the associated  $\mathbb{Z}_2$ invariant marked the start of Topological insulators (TIs), with the $\nu \in \mathbb{Z}_2$ distinguishing between the trivial $(\nu =0)$ and topological $(\nu =1)$ insulators in 2D. Bernevig et al.~\cite{Bernevig2006} predicted these 2D TIs in $\mathrm{HgTe}$ quantum wells in 2006, with their experimental verification seen by K\"onig et al.~\cite{Konig2007} in 2007. The generalization of this to 3d TI was done by Fu et al.~\cite{Fu2007} in 2007. They showed that a 3d TRS-invariant TI classification required four $\mathbb{Z}_2$ invariants $(\nu_0;\nu_1 \nu_2 \nu_3)$. From the bulk-boundary correspondence~\cite{Hasan_kane_TI_Colloquium}, these TIs have gapless surface states which have spin-momenta locking, making them robust to TRS-invariant perturbations.
+
+ Topological phases are not just limited to systems with energy gaps.
+
+
+\section{Thesis Outline}
+The primary objective of this thesis is to address several open questions and gaps in the transport literature of topological semimetals. To this end, the thesis is organized as follows.
+
+Chapter 1 provides an introduction to topological semimetals and the fundamental concepts underlying their topological character. Particular emphasis is placed on the role of Berry curvature and the quantization of Berry flux, which serve as the topological invariants characterizing these systems. Representative model Hamiltonians (low-energy effective Hamiltonians) for several important classes of topological semimetals, including Graphene, Weyl semimetals, Dirac semimetals, and Nodal-line semimetals, are introduced and analyzed. Since linear Dirac dispersions constitute a recurring theme in the study of topological materials, the chapter also discusses Dirac fermions in graphene and at the surface of topological insulators, highlighting their close connection to topological semimetal physics. Finally, the distinctive electronic properties arising from Dirac-like band dispersions are examined, motivating the study of transport phenomena in topological semimetals undertaken in the following chapter.
+
+Chapter 2 develops the theoretical framework required to study electronic transport in topological semimetals. The semiclassical Boltzmann transport equation and the Landauer–Büttiker formalism are introduced as the principal tools for describing transport phenomena in diffusive and mesoscopic regimes, respectively. These approaches are then employed to examine the characteristic transport signatures of topological semimetals and to establish the theoretical foundation for the investigations presented in the remainder of the thesis. \tbc
+
+
+\section{Classification perspective}
+Over the last four decades, it has been realized in the condensed matter community that to describe phases of matter, Landau's symmetry-breaking theory is insufficient. While symmetry breaking and local order parameters successfully describe a wide range of phases and phase transitions, the discovery of the QHE~\cite{Klitzing1980, TKNN1982} revealed the existence of phases that cannot be distinguished by any local order parameter alone. These phases are characterized by global topological invariants that are robust against local perturbations. The emergence of topology as a new organizing principle has fundamentally reshaped our understanding of quantum matter, raising the broader question of how topology and symmetry intertwine to generate distinct phases. Some fundamental works in this direction have been done towards this classification programme using mathematical tools like K-theory and group cohomology, yet the question still remains open.
+
+A useful starting point for classifying quantum phases is to ask whether a many-body ground state can be continuously deformed into a trivial direct-product state without closing the bulk energy gap~\cite{Ludwig2016}. This distinction separates phases into two broad categories: short-range entangled (SRE) phases, which can be adiabatically connected to a product state, and long-range entangled (LRE) phases, which cannot. SRE states where the symmetry is preserved are called Symmetry Protected Topological (SPT) states, and it turns out that there could be distinct SPT phases separated by a quantum phase transition with the bulk gap closing~\cite{XieChen2013}. The LRE states often show what are called as ``intrinsic bulk topological order" (anyonic excitations, ground state degeneracies depending on the topology of the system). Symmetry preserving LRE states are called Symmetry Enhanced Topological (SET) phases. Group cohomology has been used to classify bosonic SPT phases, though it's not exhaustive~\cite{XieChen2012}. 
+
+The SPT states have a bulk gap and no intrinsic topological order, and their boundaries are non-trivial (either they break the symmetry spontaneously, or have intrinsic topological order, or they are gapless). For example, if we restrict to SPT phases where we have non-interacting fermions, the boundary will always be gapless in that case. This classification of non-interacting SPT phases, incorporating the then recently discovered Topological Insulators and Superconductors was done in several ways using Anderson localization (by Schnyder, Ryu, Furusaki and Ludwig~\cite{SRFL-PRB, SRFL-IOP}), K-theory (by Kitaev~\cite{Kitaev2009}) and Quantum Anomalies (by Ryu et al~\cite{Ryu2012}). This classification was done by considering the three discrete symmetries: time-reversal $\mathcal{T}$, particle-hole conjugation $\mathcal{C}$, and chiral sublattice symmetry $S=\mathcal{TC}$ -- defining the ten symmetry classes --- Altland-Zirnbauer (AZ) classes --- also known as the ``tenfold way".
+
+In general, in crystalline solids, we have 230 space groups (the group of symmetries of a lattice incorporating both translations and rotoinversions). The topological crystalline insulator introduced by Fu in 2011~\cite{Fu2011} was one of the first SPT phases where the preserved symmetry was a crystalline one -- specifically, gapless surface states protected by mirror symmetry. The full classification of crystalline topological phases was done by two complementary approaches-- the first is the Topological Quantum Chemistry (TQC) developed by Bradlyn et al.~\cite{Bradlyn2017}, and the second approach of symmetry indicators by Po, Vishwanath, and Watanabe~\cite{Po2017}. Together, these approaches have enabled the systematic identification and classification of topological materials in realistic crystalline systems.
+
+While the classification of gapped topological phases has reached a considerable state of maturity, many recent quantum materials of interest are gapless. In those systems, the topology is not associated to the isolated valence bands separated by a bulk energy gap, but rather with protected band degeneracies/crossings in momentum space. In these gapless phases, where the bands cross along points or lines which have associated topological invariants, exhibit novel boundary states. Understanding the origin and characterization of these topological band crossings is therefore essential for the modern theory of topological materials. In the following section, we introduce the basic tools to understand the topological invariants of TSMs.
+
+
+\section{Berry phase, connection and curvature}
+\label{ch1:sec3}
+
+A `Berry phase' is a phase angle that describes the global phase evolution of a complex state vector as it is carried around a path in its parameter space. Consider a quantum system described by a Hamiltonian $H(\boldsymbol{\lambda})$
+that depends on a set of external parameters $\boldsymbol{\lambda} =
+(\lambda_1, \lambda_2, \ldots)$. Suppose the parameters are varied slowly
+along a closed path $\mathcal{C}$ in parameter space, returning to their
+initial values after a time $T$. By the adiabatic theorem, a system prepared
+in the $n$-th instantaneous eigenstate $|u_n(\boldsymbol{\lambda})\rangle$
+remains in that eigenstate throughout, acquiring only phase factors. Naively
+one expects only the dynamical phase $-\hbar^{-1}\int_0^T E_n\,dt$, but Sir Michael Berry showed in 1984~\cite{Berry1984} that a second, purely geometric
+contribution $(\gamma_n)$ is generically present. In this section, we give a brief summary of the Berry phase, its different formulations, followed by an example calculation following Ref.~\cite{Vanderbilt2018}.
+
+\subsection{Discrete formulation}
+
+For a finite set of $N$ representative states
+$|u_0\rangle, |u_1\rangle, \ldots, |u_{N-1}\rangle$ sampled around a closed loop in parameter space, the Berry phase is defined as
+\begin{equation}
+    \gamma_n = -\mathrm{Im} \ln
+    \left[
+    \langle u_0 | u_1 \rangle\,
+    \langle u_1 | u_2 \rangle \cdots
+    \langle u_{N-1} | u_0 \rangle
+    \right].
+    \label{Eq:1:berry_discrete}
+\end{equation}
+Each inner product extracts the phase accumulated between successive samples; the logarithm converts the product of phases into a sum. This form is
+manifestly gauge-invariant: under a local rephasing
+$|\tilde{u}_j\rangle \to e^{i\beta_j}|u_j\rangle$, each factor
+$\langle \tilde{u}_j | \tilde{u}_{j+1}\rangle$ acquires $e^{i(\beta_{j+1}-\beta_j)}$, and the phases sum to zero around the closed loop. Note that the Berry phase is a meaningful quantity (gauge-invariant) only when we calculate around a closed loop. 
+
+\subsection{Continuous formulation}
+
+In the continuum limit, we parametrize the loop by a continuous parameter $\lambda \in [0,1]$, with
+$|u_{\lambda=1}\rangle \equiv |u_{\lambda=0}\rangle$, and the states
+$|u_\lambda\rangle$ are assumed to be differentiable as a function of $\lambda$.
+Expanding the logarithm of a typical overlap factor,
+\begin{equation}
+    \ln\langle u_\lambda | u_{\lambda+d\lambda}\rangle
+    = \ln\left(1 + d\lambda\,\langle u_\lambda|\partial_\lambda u_\lambda\rangle + \mathcal{O}\left((d\lambda)^2 \right)\right) = d\lambda\,\langle u_\lambda|\partial_\lambda u_\lambda\rangle + \mathcal{O}\left((d\lambda)^2 \right),
+\end{equation}
+and summing over the loop, the discrete formula~\eqref{Eq:1:berry_discrete}
+becomes
+\begin{equation}
+    \gamma_n = -\mathrm{Im} \oint_{\mathcal{C}} \langle u_\lambda | \partial_\lambda u_\lambda \rangle
+    \, d\lambda
+    \equiv \oint_{\mathcal{C}} \mathcal{A}(\lambda)\, d\lambda,
+    \label{Eq:1:berry_continuous}
+\end{equation}
+where the \emph{Berry connection} (or Berry vector potential) is defined as
+\begin{equation}
+    \mathcal{A}(\lambda) = i\langle u_\lambda | \partial_\lambda u_\lambda \rangle.
+    \label{Eq:1:berry_connection}
+\end{equation}
+The Berry connection is real (since
+$\partial_\lambda\langle u|u\rangle = 0$ implies
+$\mathrm{Re}\langle u|\partial_\lambda u\rangle = 0$) but not
+gauge-invariant. Under $|\tilde{u}_\lambda\rangle \to e^{-i\beta(\lambda)}|u_\lambda\rangle$
+one finds
+\begin{equation}
+    \tilde{\mathcal{A}}(\lambda) \;\longrightarrow\; \mathcal{A}(\lambda) + \partial_\lambda \beta(\lambda),
+    \label{Eq:1:berry-connection-gauge}
+\end{equation}
+in exact analogy with the electromagnetic gauge transformation
+$\tilde{A}_\mu \to A_\mu + \partial_\mu \chi$. However, since the path is closed $(|\tilde{u}_{\lambda=1}\rangle = |\tilde{u}_{\lambda=0}\rangle)$,
+$\beta(\lambda=1) = \beta(\lambda=0) + 2\pi m$ for some integer $m$, so the
+Berry phase transforms as
+\begin{equation}
+    \tilde{\gamma}_n \;\longrightarrow\; \gamma_n + 2\pi m.
+\end{equation}
+The Berry phase is therefore gauge-invariant modulo $2\pi$ and constitutes a
+physical observable.
+
+\subsection{Berry curvature}
+
+When the parameter space is continuous and multidimensional,
+$\boldsymbol{\lambda} = (\lambda_1, \lambda_2, \ldots)$, the Berry connection
+becomes a vector,
+\begin{equation}
+    \mathcal{A}_\mu(\boldsymbol{\lambda}) = i\langle u | \partial_\mu u \rangle,
+    \qquad \partial_\mu \equiv \frac{\partial}{\partial \lambda_\mu},
+\end{equation}
+and the Berry phase around a closed loop $\mathcal{C}$ bounding a surface $S$
+is
+\begin{equation}
+    \gamma_n = \oint_{\mathcal{C}} \mathcal{A}_\mu \, d\lambda^\mu
+    = \int_S \Omega_{\mu\nu} \, d\lambda^\mu \wedge d\lambda^\nu,
+    \label{Eq:1:berry_stokes}
+\end{equation}
+where the second equality follows from Stokes' theorem and the
+\emph{Berry curvature tensor} is the antisymmetric two-form
+\begin{equation}
+    \Omega_{\mu\nu}(\boldsymbol{\lambda})
+    = \partial_\mu \mathcal{A}_\nu - \partial_\nu \mathcal{A}_\mu
+    = -2\,\operatorname{Im}
+      \langle \partial_\mu u | \partial_\nu u \rangle.
+    \label{Eq:1:berry_curvature}
+\end{equation}
+Using Eq.~\eqref{Eq:1:berry-connection-gauge}, we see that $\Omega_{\mu\nu}$ is gauge-invariant even though $\mathcal{A}_\mu$ is not.
+In three-dimensional parameter space, it is convenient to work with the vector $\boldsymbol{\Omega} = \nabla \times
+\mathcal{\mathbf{A}}$, where $\nabla = \left(\partial_{\lambda_1}, \partial_{\lambda_2}, \partial_{\lambda_3}  \right)$, so that~\eqref{Eq:1:berry_stokes} takes the familiar flux form $\gamma_n = \int_S \boldsymbol{\Omega}\cdot d\mathbf{S}$.
+
+An equivalent and computationally useful expression~\cite{Bernevig_book_2013} is obtained by inserting a complete set of eigenstates between the two derivatives: 
+\begin{equation}
+    \Omega_{\mu\nu} = -2\,\operatorname{Im} \sum_{m \neq n}
+    \frac{\langle u_n | \partial_\mu H | u_m \rangle
+          \langle u_m | \partial_\nu H | u_n \rangle}
+         {(E_m - E_n)^2}.
+    \label{Eq:1:berry_curvature_sumrule}
+\end{equation}
+This form shows explicitly that the Berry curvature diverges at band degeneracies, which are precisely the band crossing points in semimetals. We note that such points where the Berry curvature diverges are called diabolic points, and in TSMs these diabolic points in momentum space carry an associated topological invariant, commonly known as the topological charge. 
+
+\subsection{Example: spin-$\tfrac{1}{2}$ in a magnetic field}
+
+Consider a spin-$\tfrac{1}{2}$ particle in a
+slowly rotating magnetic field $\mathbf{B} = B\,\hat{n}$, with Hamiltonian
+\begin{equation}
+    H = - \gamma \,\mathbf{S} \cdot \mathbf{B}=-\left(\frac{\gamma\hbar B}{2}\right)\,\hat{n}\cdot \boldsymbol{\sigma},
+\end{equation}
+where $\gamma$ is the gyromagnetic moment, $\mathbf{S} =\hbar\boldsymbol{\sigma}/2 $ is the spin and $\boldsymbol{\sigma}$ the vector of Pauli matrices. The parameter space is the unit sphere $S^2$ of
+field directions $\hat{n} = (\sin\theta\cos\phi,\, \sin\theta\sin\phi,\,
+\cos\theta)$. The spin-up eigenstate is
+\begin{equation}
+    |\!\uparrow_{\hat{n}}\rangle = \begin{pmatrix} \cos(\theta/2) \\
+    \sin(\theta/2)\,e^{i\phi} \end{pmatrix}.
+\end{equation}
+A direct calculation of the Berry connection on the unit sphere gives
+\begin{equation}
+    \mathcal{A}_\phi = i\langle\uparrow_{\hat{n}}|\partial_\phi|\uparrow_{\hat{n}}\rangle = -\frac{1-\cos\theta}{2},\qquad \mathcal{A}_\theta = 0,
+\end{equation}
+and the Berry curvature
+\begin{equation}
+    \Omega_{\theta\phi}= \partial_{\theta}\mathcal{A}_\phi -\partial_{\phi}\mathcal{A}_\theta = -\frac{\sin\theta}{2},
+\end{equation}
+which is that of a magnetic monopole of charge $-\tfrac{1}{2}$ at the origin
+of parameter space. The Berry phase for any loop $\mathcal{C}$ on the unit sphere is therefore
+\begin{equation}
+    \gamma_1 = -\frac{1}{2}\int_S \sin\theta\, d\theta\, d\phi
+    = -\frac{\Omega_{\mathcal{C}}}{2},
+\end{equation}
+where $\Omega_{\mathcal{C}}$ is the solid angle subtended by $\mathcal{C}$
+at the origin. For a loop encircling the entire sphere,
+$\Omega_{\mathcal{C}} = 4\pi$ and $\gamma_1 = -2\pi \equiv 0\pmod{2\pi}$;
+for a great circle, $\Omega_{\mathcal{C}} = 2\pi$ and $\gamma_1 = -\pi$. The
+sign change $e^{i\gamma_1} = -1$ is the familiar spinor sign reversal under a $2\pi$ rotation. In the next section, we discuss TSMs and show how the above Berry phase calculation helps to define the chirality of the Weyl nodes, and what kind of invariants are associated to the diabolic points.
+
+
+\section{Topological Semimetals}
+\label{ch1:sec4}
+
+Semimetals are solids where there is a partial overlap of conduction and valence bands, unlike metals, which have fully overlapping bands or insulators with no band overlap. This partial overlap gives semimetals some interesting features, like no band gap, a vanishing density of states (DOS) at the Fermi level.  In topological semimetals (TSMs) the band crossings are non-accidental. Non-accidental crossings are those crossings which cannot be removed by perturbations (more specifically, symmetry-preserving perturbations). Typically, when bands cross (accidental crossings), they hybridize, and due to the phenomena of level repulsion, create a band gap. In topological semimetals, typically these symmetries could be crystalline symmetries (like some non-symmorphic space groups) or time-reversal. In gapless systems, topological invariants are not attributed to the overall bands, but rather around the diabolic points/lines.
+
+
+\subsection{Dirac materials}
+ The Dirac equation in d+1 dimensions is given as:
+\begin{equation}
+    \left(i\gamma^{\mu}\partial_{\mu} - m \right) \psi = 0,
+\label{Eq:1:dirac_equation}
+\end{equation}
+where $\mu = 0,1,...,d$ is a label for space and time. These gamma matrices satisfy $\{ \gamma^{\mu}, \gamma^{\nu} \} = 0$ for $\mu \neq \nu$ and $(\gamma^0 )^2 = - (\gamma^i )^2 = \mathbbm{1}$. For $d = 1, 2$, the smallest matrices satisfying these relations have to be $2 \times 2$, whereas for $d = 3$, it has to be $4 \times 4$. For d=3, the $4 \times 4$ gamma matrices can be represented as $\gamma^0 = \mathbbm{1} \otimes \sigma_x,\; \gamma^i = \sigma_i \otimes i\sigma_y$ and  $\gamma^5 = i\gamma^0 \gamma^1 \gamma^2 \gamma^3 = - \mathbbm{1} \otimes \sigma_z$. The chirality is given by $\gamma_5 \psi_{\pm} = \pm \psi_{\pm}$ and the massless Dirac equation simplifies to
+\begin{eqnarray}
+    i\partial_t \psi_{\pm} &&= H_{\pm} \psi_{\pm}, \nonumber \\
+    H_{\pm} &&=  \pm \mathbf{\sigma} \cdot \mathbf{p}.
+    \label{Eq:1:Massless-Dirac-Weyl}
+\end{eqnarray}
+ 
+Dirac materials show a few universal properties \cite{Balatsky2014}:
+\begin{itemize}
+    \item \textbf{Thermodynamics}: The electronic specific heat at low temperatures goes like $T^d$ ($ C(T)_{T \to 0} \sim T^d$), where $d$ is the dimension of the material. The density of states follows $g(E) \sim E^{d-1}$ when the chemical potential $(\mu)$ is close to zero. This specific heat dependence has been experimentally verified in graphene \cite{Pop2012}. 
+    \item \textbf{Magnetic field dependence}: Under strong external magnetic fields, Landau levels form. For Dirac fermions, the energy spacing between these levels is proportional to \( \sqrt{B} \), whereas for their free fermion counterpart with a parabolic dispersion relation, the energy spacing is proportional to \( B \). We calculate rough energy scales for the two cases-\\
+For free fermions:
+\begin{equation}
+    \Delta E = \hbar \omega_c = \hbar \frac{eB}{m} \sim 1meV \quad(B=10T)
+\end{equation}
+For Dirac fermions:
+\begin{equation}
+    \Delta E = \hbar \omega_c = v_F\sqrt{eB \hbar}  \sim 100meV \quad(B=10T)
+\end{equation}
+This large energy gap in Landau levels for Dirac fermions causes the Quantum Hall Effect (QHE) to be observed at room temperatures $k_B T_{room} \approx 26meV$ in graphene \cite{Geim2007}.
+\item \textbf{Suppression of backscattering}: If an impurity preserves chirality, then backscattering from $\mathbf{k} \to -\mathbf{k}$, requires a simultaneous flip of (pseudo) spin $\mathbf{\sigma} \to -\mathbf{\sigma} $, which is forbidden. Hence, unlike usual metals with free fermions, there is a suppression of backscattering for Dirac fermions.\\
+\end{itemize}
+%
+Our interest lies in semimetals, particularly graphene, which consists of a single layer of carbon atoms arranged in a hexagonal lattice structure. Graphene serves as an ideal testbed for studying Dirac fermions due to its unique electronic properties. In graphene, electrons behave as massless Dirac fermions, exhibiting linear energy dispersion near the Dirac points in its Brillouin zone. These Dirac fermions are described by the following Hamiltonian, which captures their relativistic-like behaviour in the material~\cite{Neto2009review} :
+\begin{equation}
+    H_D = c\mathbf{\sigma}\cdot\mathbf{p}+mc^2 \sigma_z
+\end{equation}
+where $\mathbf{\sigma} = (\sigma_x, \sigma_y)$ and $\sigma_z$ are Pauli matrices. The low-energy Hamiltonian of graphene around $\mathbf{K}$, follows the above with $m \to 0$ and $c $ replaced by $v_F$(Fermi velocity). In graphene, this Hamiltonian describes the behaviour of massless Dirac fermions, where the positive and negative energy eigenstates correspond to particle and hole excitations, respectively. These excitations are characterized by a linear energy-momentum relationship, leading to a Dirac cone in the band structure.  Dirac fermions are not unique to graphene; they also appear on the surface of topological insulators. In these materials, the surface states are protected by time-reversal symmetry, leading to robust, spin-momentum-locked Dirac fermions that are immune to backscattering from non-magnetic impurities \cite{Hasan_kane_TI_Colloquium}. 
+To show how Dirac fermions emerge in crystalline solids, we take graphene and show how a simple tight-binding model of electrons in a honeycomb lattice gives rise to a low-energy effective Hamiltonian described by the Dirac Hamiltonian. We also review several key features of graphene that have attracted considerable interest within the physics community.
+
+
+\subsection{Graphene}
+
+Graphene is a two-dimensional sheet of carbon atoms arranged in a hexagonal honeycomb lattice. One intriguing aspect of graphene is its low-energy excitations, which manifest as massless, Dirac fermions. In neutral graphene, the chemical potential precisely intersects the Dirac point. This specific dispersion, applicable only at low energies, closely mirrors the physics of quantum electrodynamics (QED) for massless fermions, with the difference that in graphene, the Dirac fermions move at a speed $v_F$, which is 300 times slower than the speed of light, $c$. Consequently, many of the unique properties of QED can emerge in graphene, albeit at significantly reduced speeds. Dirac fermions in graphene exhibit unique behaviours not seen in ordinary electrons. One such behaviour is the Klein paradox, where Dirac fermions can pass through classically forbidden regions with a probability of one, making them impossible to trap using electrostatic potentials. Additionally, in the presence of confining potentials, Dirac fermions exhibit zitterbewegung, or jittery motion of the wavefunction \cite{itzykson2006quantum}. Electrostatic potentials in graphene can be easily induced by disorder, which is unavoidable in materials. This has led to significant interest in trying to understand how the disorder impacts electron physics and the transport properties of graphene. Moreover, Dirac fermions are immune to localization effects typically seen in ordinary electrons \cite{Lee1985}. Experimental evidence has shown that electrons in graphene can travel without scattering over micrometre distances \cite{novoselov2004electric}. We follow \cite{Neto2009review} and show how Dirac spectra come in graphene.\\
+In graphene, the carbon atoms are arranged in a hexagonal structure as shown in Fig. \ref{Fig:Graphene1}, with its electronic structure arising from the delocalized $\bfs{\pi}-$electrons coming from the $p_z$ orbitals (oriented perpendicular to the plane of the sheet). We can write lattice vectors which make a unit cell containing two atoms as:
+\begin{eqnarray}
+    \mathbf{a}_1 = \frac{a}{2}\left( 3, \sqrt{3} \right), \quad \mathbf{a}_2 = \frac{a}{2}\left( 3, -\sqrt{3} \right),
+\end{eqnarray}
+where $a \approx 1.42$ \AA\; is the carbon-carbon distance. The reciprocal lattice vectors, which follow $\mathbf{a}_i \cdot \mathbf{b}_j = 2\pi \delta_{ij}$, are given by:
+\begin{eqnarray}
+    \mathbf{b}_1 = \frac{2\pi}{3a}\left( 1, \sqrt{3} \right), \quad \mathbf{b}_2 = \frac{2\pi}{3a}\left( 1, -\sqrt{3} \right).
+\end{eqnarray}
+The Wigner-Seitz cell of the reciprocal lattice becomes our Brillouin zone, as shown in Fig. \ref{Fig:Graphene1}. This Brillouin zone is a hexagon with corners labelled \textbf{K}, and \textbf{K'} called the Dirac points, which are given by:
+\begin{eqnarray}
+    \mathbf{K} = \frac{2\pi}{3\sqrt{3}a}\left(  \sqrt{3},1 \right), \quad \mathbf{K'} = \frac{2\pi}{3\sqrt{3}a}\left(  \sqrt{3},-1 \right).
+\end{eqnarray}
+The three nearest neighbours and six next nearest neighbours vectors are given by:
+\begin{eqnarray}
+    \mathbf{\delta}_1 = \frac{a}{2}\left( 1, \sqrt{3} \right) \quad \mathbf{\delta}_2 = \frac{a}{2}\left( 1, -\sqrt{3} \right) \quad \mathbf{\delta}_3 = -a(1,0)
+\end{eqnarray}
+\begin{eqnarray}
+     \mathbf{\delta '}_1 = \pm \mathbf{a}_1, \quad \mathbf{\delta '}_2 = \pm \mathbf{a}_2, \quad \mathbf{\delta '}_3 = \pm (\mathbf{a}_2 - \mathbf{a}_1).
+\end{eqnarray}
+\begin{figure}[htb] 
+ \centering
+   \includegraphics[height=5cm]{Figures/chapter1/graphene1.png}
+ \caption{The hexagonal lattice structure of Graphene and the reciprocal lattice space Brillouin zone. Figure taken from \cite{Neto2009review}.}
+ \label{Fig:Graphene1}
+\end{figure}
+The tight-binding Hamiltonian for (spin-degenerate) electrons in graphene that can hop to nearest and next nearest neighbour is given by:
+\begin{equation}\label{Eqn:GrapheneMainTBeqn}
+    H = -t \sum_{\langle i, j \rangle} \left(a^\dagger _i b_j + \mathrm{h.c.} \right) -t' \sum_{\langle\langle i, j \rangle \rangle} \left(a^\dagger _i a_j+ b^\dagger _i b_j + \mathrm{h.c.}  \right)
+\end{equation}
+where $a_i$ operator and  $b_i$ operator annihilate electrons of sublattice A and B, respectively, at site $\mathbf{R}_i$; and $t$ and $t'$ are the hopping energies for nearest and next nearest neighbour, respectively.  To find the energy eigenvalues, we take our Hamiltonian to $\bf{k}$-space by using the following Fourier relation:
+\begin{equation}
+    a_i = \frac{1}{\sqrt{N}} \sum_{\mathbf{k}}e^{-i\mathbf{k} \cdot \mathbf{R}_i} a_{\mathbf{k}}, \quad b_i = \frac{1}{\sqrt{N}} \sum_{\mathbf{k'}}e^{-i\mathbf{k'} \cdot \mathbf{R}_i} b_{\mathbf{k'}}
+\end{equation}
+where $N$ is the number of sublattice sites A and B.
+\begin{align} \label{Eqn:GrapheneFourier1}
+   H = -\frac{t}{N} \sum_{i \in A}\sum_{\mathbf{\delta},\mathbf{k},\mathbf{k'}} \left( e^{i(\mathbf{k} -\mathbf{k'})\cdot \mathbf{R}_i}  e^{-i\mathbf{k'} \cdot \mathbf{\delta}} a^\dagger _{\mathbf{k}} b_{\mathbf{k'}} + \mathrm{h.c.} \right) -\frac{t'}{N} \sum_{\substack{i \in A \\ \mathrm{OR} \\ j \in B}}\sum_{\mathbf{\delta},\mathbf{k},\mathbf{k'}} \big( e^{i(\mathbf{k} -\mathbf{k'})\cdot \mathbf{R}_i}  e^{-i\mathbf{k'} \cdot \mathbf{\delta'}} a^\dagger _{\mathbf{k}} a_{\mathbf{k'}}+ \nonumber \\
+  + e^{i(\mathbf{k} -\mathbf{k'})\cdot \mathbf{R}_j}  e^{-i\mathbf{k'} \cdot \mathbf{\delta'}} b^\dagger _{\mathbf{k}} b_{\mathbf{k'}} + \mathrm{h.c.} \big)
+\end{align}
+%
+Using the lattice-orthogonality relation of plane waves below 
+\begin{equation}
+    \sum_{i \in A} e^{i(\mathbf{k} -\mathbf{k'})\cdot \mathbf{R}_i} = \sum_{j \in B} e^{i(\mathbf{k} -\mathbf{k'})\cdot \mathbf{R}_j} = N \delta_{\mathbf{k}, \mathbf{k'}}.
+\end{equation}
+Simplifies Eqn.(\ref{Eqn:GrapheneFourier1}) to,
+\begin{equation}
+    H = -t \sum_{\mathbf{\delta},\mathbf{k}} \left(  e^{-i\mathbf{k \cdot \delta}} a^\dagger _{\mathbf{k}} b_{\mathbf{k}} + \mathrm{h.c.} \right) -t'\sum_{\mathbf{\delta'},\mathbf{k}} \left(   e^{-i\mathbf{k \cdot \delta'}} a^\dagger _{\mathbf{k}} a_{\mathbf{k}}+   e^{-i\mathbf{k \cdot \delta'}} b^\dagger _{\mathbf{k}} b_{\mathbf{k}} + \mathrm{h.c.} \right).
+\end{equation}
+We define quantities
+\begin{equation}
+    \Delta_{\mathbf{k}} = \sum_{\mathbf{\delta}}e^{i\mathbf{k \cdot \delta}} \quad \Delta'_{\mathbf{k}} = f(\mathbf{k}) = \sum_{\mathbf{\delta'}}e^{i\mathbf{k \cdot \delta'}}
+\end{equation}
+The summation, when expanded and written properly, gives us
+\begin{equation}
+    \Delta_{\mathbf{k}} = e^{-ik_x a} \left[1+2e^{i3k_x a/2} \cos \left(  \frac{\sqrt{3}}{2}k_y a \right)    \right],
+\end{equation}
+
+\begin{equation}
+    \Delta'_{\mathbf{k}} = f(\mathbf{k}) = 4 \cos \left(  \frac{\sqrt{3}}{2}k_y a \right) \cos \left( \frac{3}{2}k_x a  \right)+2 \cos \left(\sqrt{3}k_y a \right).
+\end{equation}
+With these, we can now express our Hamiltonian in Eqn. (\ref{Eqn:GrapheneMainTBeqn}) as
+\begin{eqnarray} \label{Eqn:GrapheneHamiltonian}
+    H = \sum_{\mathbf{k}} \mathbf{\Psi}^\dagger h(\mathbf{k}) \mathbf{\Psi},
+\end{eqnarray}
+where
+\begin{equation}
+    \mathbf{\Psi} \equiv \begin{pmatrix}
+        a_{\mathbf{k}}\\
+        b_{\mathbf{k}}
+    \end{pmatrix}, \quad \quad \mathbf{\Psi}^\dagger = \begin{pmatrix}
+        a_{\mathbf{k}}&
+        b_{\mathbf{k}}
+    \end{pmatrix},
+\end{equation}
+and
+\begin{eqnarray}
+    h(\mathbf{k}) = \begin{pmatrix}
+        -t'\Delta'_{\mathbf{k}} & -t \Delta_{\mathbf{k}}\\
+        -t\Delta^*_{\mathbf{k}} & -t'\Delta'_{\mathbf{k}}
+    \end{pmatrix}.
+\end{eqnarray}
+%
+The energy eigenvalues of this matrix are
+\begin{equation}
+    E_{\pm} =  \pm t \sqrt{\Delta^*_{\mathbf{k}} \Delta_{\mathbf{k}}} -t'\Delta'_{\mathbf{k}}
+\end{equation}
+where the plus and minus signs show the energies of the upper and lower bands, respectively. This simplifies to
+\begin{eqnarray}
+     E_{\pm}(\mathbf{k}) = \pm t \sqrt{3 + f(\mathbf{k})} -t' f(\mathbf{k})
+\end{eqnarray}
+This energy dispersion is plotted in Fig. \ref{Fig:Graphene2}. Notice, that at $\mathbf{k} = \mathbf{K},$ or $ \mathbf{K'}$ s; $f(\mathbf{k}) = -3$ and hence when $t' = 0$, then the energy goes to zero and the two bands meet. Near those points, $\mathbf{k} = \mathbf{q}+ \mathbf{K}$, with $|\mathbf{q}| \ll |\mathbf{K}|$:
+\begin{eqnarray}
+     E_{\pm}(\mathbf{q}) = \pm v_F |\mathbf{q}| \;+\; \mathcal{O}((q/K)^2),
+\end{eqnarray}
+where $\mathbf{q}$ is momentum measured from the Dirac points, $v_F = 3ta/2 \simeq 10^6$m/s is the Fermi velocity. This dispersion near the $\mathbf{K}$ point is plotted in Fig. \ref{Fig:Graphene2}. In a clean sample of freestanding graphene, the two sublattices interchange seamlessly under a real-space inversion, rendering them effectively indistinguishable from each other. Hence, the inversion $\mathcal{I}$ means $\mathbf{k} \to -\mathbf{k}$ and exchanging sublattice (A $\leftrightarrow$B as in Eqn.(\ref{Eqn:GrapheneHamiltonian}) ) by $\sigma_x$:
+\begin{eqnarray*}
+    h(\mathbf{k}) = \sigma_x  h(-\mathbf{k})\sigma_x.
+\end{eqnarray*}
+In the absence of a magnetic field, we have the time-reversal symmetry, $\mathcal{T}$~\cite{Bernevig_book_2013}:
+\begin{eqnarray*}
+    h(-\mathbf{k}) =  h^*(\mathbf{k}).
+\end{eqnarray*}
+The presence of both of these symmetries forces the mass term proportional to $\sigma_z$ to vanish, which gives us massless Dirac fermions. This can be seen easily by observing that the TRS implies $m(q_x,q_y) = m(-q_x,-q_y)$, and the inversion symmetry implies $m(q_x,q_y) = -m(-q_x,-q_y)$, forcing the mass term to vanish.
+\begin{figure}[htb]
+ \centering
+   %\includegraphics[height=4.5cm]{Figures/chapter1/graphene2.pdf}
+   %\includegraphics[height=4.5cm]{Figures/chapter1/graphene3.pdf}
+ \caption{Figure on the left shows the Energy dispersion plot for graphene for $t=2.7$eV and $t' = 0.2t$. The figure on the right shows the energy dispersion near the $\mathbf{K}$ point with $v_F = 1$, which is a Dirac cone. }
+ \label{Fig:Graphene2}
+\end{figure}
+
+Dirac dispersion also appears at the surface of topological insulators. Topological insulators (TI) are materials with strong spin-orbit coupling, an insulating bulk, and conducting surface states. Hamiltonians which can be adiabatically changed from one to another without closing the band gap fall in the same topological equivalence class. It has been shown \cite{Hasan_kane_TI_Colloquium} that time-reversal invariant insulators in 2D can have two values of topological invariant $\nu \in \mathbb{Z}_2$, with $\nu = 0$ called ``normal insulators'' which are equivalent to vacuum and  $\nu = 1$ called ``topological insulators''. According to the bulk-boundary correspondence, a change in the invariant $\Delta \nu$ corresponds to surface states at the interface, which closes the energy gap. Hence, at the surface of Topological insulators, which is an interface between the vacuum and the bulk TI, we get gapless modes. These boundary states have been observed experimentally in $\mathrm{HgTe}$ quantum wells, which realize a two-dimensional topological insulator~\cite{Konig2007}, and in $\mathrm{Bi}_2\mathrm{Se}_3$, a three-dimensional topological insulator whose surface states form a single Dirac cone~\cite{Xia2009}. Next, we discuss this in detail with a concrete model in hand.
+
+\subsection{Topological insulator boundaries}
+
+In this subsection, we adopt a minimal 4-band model of 3D TI following Ref.~\cite{Shen2017_book} and examine its surface physics. We take our Bloch Hamiltonian of a 3D cubic lattice, with lattice spacing $a$, as
+\begin{equation}
+    H = A(\sin k_xa \alpha^1+\sin k_ya \alpha^2+\sin k_za \alpha^3)+\left(\Delta-4B \left( \sin^2 \frac{k_x a}{2} + \sin^2 \frac{k_y a}{2}+ \sin^2 \frac{k_z a}{2}\right)\right)\gamma^0,
+\end{equation}
+where $\alpha^i = \gamma^0 \gamma^i$ are given as the product of Dirac matrices introduced in Eq.~\eqref{Eq:1:dirac_equation}. This Hamiltonian has a twofold degenerate bandstructure with energy dispersion
+\begin{equation}
+    E_{\bm{k},\pm} = \pm\sqrt{A^2 \left(\sum_{i=x,y,z}\sin^2 k_ia \right)^2+\left(\Delta-4B\sum_{i=x,y,z}\sin^2 \frac{k_ia}{2} \right)^2}.
+\end{equation}
+ We see that our Hamiltonian has band crossings when the parameters satisfy: $\Delta = 0, 4B, 8B, 12B$. We will see now how these parameter values correspond to quantum phase transition points with $\dfrac{\Delta}{B}<0$, $4<\dfrac{\Delta}{B}<8$ and $12<\dfrac{\Delta}{B}$ regimes being the trivial insulator, and the $0<\dfrac{\Delta}{B}<4$, and $8<\dfrac{\Delta}{B}<12$ regimes being topological insulator.
+ For this Hamiltonian, the eigenvectors are given as
+ \begin{equation}
+     \psi_{1,-}= \begin{pmatrix}
+\frac{\Delta-4B \sum_{i=x,y,z}\sin^2 \frac{k_ia}{2}}{A(\sin k_xa+i \sin k_ya)} \\
+\frac{A \sin k_z a +E_{\bm{k},-}}{A(\sin k_xa+i \sin k_ya)}\\
+0\\
+1
+\end{pmatrix}, \psi_{1,+}= \begin{pmatrix}
+\frac{\Delta-4B \sum_{i=x,y,z}\sin^2 \frac{k_ia}{2}}{A(\sin k_xa+i \sin k_ya)} \\
+\frac{A \sin k_z a +E_{\bm{k},+}}{A(\sin k_xa+i \sin k_ya)}\\
+0\\
+1
+\end{pmatrix},\psi_{2,-}=\sty{T}\psi_{1,-}, \psi_{2,+}= \sty{T}\psi_{1,+},
+ \end{equation}
+where $\psi_{1,-}$ and $\psi_{2,-}$ are the eigenvectors for the negative energy eigenvalues, and $\psi_{1,+}$ and $\psi_{2,+}$ are the eigenvectors for the positive energy eigenvalues.
+ The TRS operator is given as 
+ \begin{equation}
+    \sty{T}= K
+ \end{equation}
+ with $K$ being the complex conjugation operator.
+
+
+
+
+
+
+
+
+
+
+\subsection{Dirac and Weyl Semimetals}
+
+There exist materials where a Dirac-like spectrum appears in three dimensions (3D). These materials, known as 3D Dirac semimetals, have a Hamiltonian of the form:  $H_D = c\mathbf{\sigma}\cdot\mathbf{p}$ where the momentum \textbf{p} now has three components.  Dirac semimetals (DSMs) are the 3D counterpart of 2D Dirac fermions in graphene. The low-energy effective band structures of DSMs have a Dirac node, along with linear energy dispersion in all 3 directions. Depending on whether there is band degeneracy at the Dirac nodal point, these materials are called three-dimensional Dirac semimetals or Weyl semimetals (WSMs) \cite{Vishwanath_Weyl_review} respectively. The Weyl equation is a simplification of the Dirac equation with massless fermions and a definite chirality as shown in Eq.~\eqref{Eq:1:Massless-Dirac-Weyl}. \imp
+
+A simple two-band model \cite{Murakami2014} for a WSM with two Weyl nodes separated in the $k_z$ direction in momentum space is 
+\begin{eqnarray}
+    H_{weyl} &&= v \left( \sigma_x k_x +  \sigma_y k_y \right) + m(k_z) \sigma_z, \nonumber \\
+    m(k_z) &&= \frac{v}{2k_W} \left(  k_z ^2 - k_W ^2 \right)
+\end{eqnarray}
+We see that these Weyl nodes cannot be removed by small perturbations in the Hamiltonian, as small perturbations could only move around the band crossings but not open a gap. These Weyl nodes have an associated topological invariant (Chiral charge) which can be calculated as 
+\begin{equation}
+    C_n = \frac{1}{2\pi} \int_S \mathbf{\Omega}_n (\mathbf{k})d\mathbf{S},
+\end{equation}
+where the Berry curvature, $\mathbf{\Omega}_n  = \nabla_\mathbf{k} \times \mathcal{A}_n (\mathbf{k}) $ and $ \mathcal{A}_n (\mathbf{k}) = i \langle u_{\mathbf{k},n} | \nabla_{\mathbf{k}}|u_{\mathbf{k},n} \rangle $, and $|u_{\mathbf{k},n} \rangle$ is the Bloch wavefunction of $n$-$th$ band. For our $H_{weyl}$, the topological invariant of the two Weyl nodes comes out to be  $\pm 1$ (See Fig. \ref{Fig:WSM1}). These Weyl nodes act as monopoles of Berry curvature in momentum space, leading to unique transport phenomena such as the chiral anomaly, which manifests as an imbalance between left-handed and right-handed Weyl fermions when subjected to parallel electric and magnetic fields~\cite{Ong2020}. 
+\begin{figure}[htb] 
+ \centering
+   \includegraphics[height=5cm]{Figures/chapter1/WSM1.png}
+\caption{ The integral of the berry curvature on any closed 2D surface enclosing the Weyl points is an integer. Weyl points behave as sources or sinks  of the Berry curvature corresponding to positive or negative integers. Figure taken from \cite{Hasan2021}.}
+ \label{Fig:WSM1}
+\end{figure}
+
+\subsection{Nodal-line semimetals}
+Nodal-line semimetals are semimetals where the conduction and valence bands in 3D-momentum space meet along a nodal line (1D band crossing). The nodal line could be a straight line, an arc, or a circle. In the below model  Hamiltonian \cite{yang2022quantum} the band crossing is along a circle of radius $k_0$, and is given as
+\begin{equation}
+    H(\mathbf{k}) = vk_z \sigma_y + \lambda(k^2 - k_0 ^2) \sigma_z. \label{Eq:1:OrigHamiltonian}
+\end{equation}
+
+The energy eigenstates of the Hamiltonian are given as
+\begin{equation}
+    \varepsilon_{\mathbf{k},\eta = \pm} ^{(b)} = \eta \sqrt{v^2k_z ^2+ \lambda^2(k^2 - k_0 ^2)^2},
+\end{equation}
+where the index $\eta$ determines whether it's in the conduction or valence band. This dispersion relation gives us a toroidal Fermi surface for small values of chemical potentials and a spherical Fermi surface for large chemical potentials (See Fig. \ref{Fig:Lifshitz}). To get an order of the kind of values that parameters $v, \lambda,$ and $k_0$ have in real materials, we use the values provided in \cite{Schnyder2016} for ${\mathrm{Ca}}_{3}{\mathrm{P}}_{2}$ (which is an NLS in the absence of SOC):
+$v = 2.5$ eV\AA,  $\lambda =4.34$ eV\AA$^2$ and $k_0$ = 0.206 \AA$^{-1}$. This makes $\alpha =  v/v_0 = 1.4$ and $v_0 = 2\lambda k_0= 2.6\times 10^5$m/s. For our study in future cases, we always take $\alpha = 1$.\\
+Nodal-line semimetals have been theoretically proposed and experimentally confirmed in $\mathrm{PbTaSe}_2$ \cite{Fu2019} and $\mathrm{ZrSiS}$ \cite{Bian2016}. The topological invariant associated with the nodal line semimetals are the integrals of Berry connection given as
+\begin{equation}
+    \gamma_n = \int_C \mathcal{A}_n (\mathbf{k}) \cdot d\mathbf{k},
+\end{equation}
+where $\mathcal{A}_n (\mathbf{k})$ is the vector-valued function (Berry connection) defined as
+\begin{equation}
+    \mathcal{A}_\eta (\mathbf{k}) = i \langle u_{\mathbf{k},\eta} | \nabla_{\mathbf{k}}|u_{\mathbf{k},\eta} \rangle .
+\end{equation}
+This integral $\gamma$ always comes out to be $\pi$ for any path encircling the nodal line in the momentum space (shown in Fig. \ref{Fig:NLS1}).
+\begin{figure}[htb] 
+ \centering
+   \includegraphics[height=5cm]{Figures/chapter1/NLS1.png}
+ \caption{The integral of Berry connection along any loop encircling the nodal line gives us $\gamma = \pi$. Figure taken from \cite{Hasan2021}.}
+ \label{Fig:NLS1}
+\end{figure}
+
+The bulk eigenstates are given as
+\begin{eqnarray}
+    |\Phi_{\mathbf{k},\eta} ^{(b)}({\bf r})\rangle =  e^{i{\bf k}\cdot{\bf r}}|u_{\mathbf{k},\eta} \rangle,
+\end{eqnarray}
+where $|u_{\mathbf{k},\eta} \rangle$ are the eigenstates of our Hamiltonian given in Eq. (\ref{Eq:1:OrigHamiltonian}), 
+\begin{eqnarray}
+    |u_{\mathbf{k},\eta} \rangle = \mathcal{N} \begin{pmatrix}
+        ivk_z\\
+         \lambda(k^2 -k_0 ^2) - \varepsilon_{\mathbf{k},\eta } ^{(b)}
+    \end{pmatrix} . 
+\end{eqnarray}

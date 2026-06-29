@@ -1,0 +1,17 @@
+\babel@toc {english}{}\relax 
+\contentsline {section}{\numberline {0.1}Plan}{7}{section.0.1}%
+\contentsline {chapter}{\numberline {1}Introduction}{8}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Thesis Outline}{9}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Classification perspective}{10}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Berry phase, connection and curvature}{11}{section.1.3}%
+\contentsline {subsection}{\numberline {1.3.1}Discrete formulation}{11}{subsection.1.3.1}%
+\contentsline {subsection}{\numberline {1.3.2}Continuous formulation}{11}{subsection.1.3.2}%
+\contentsline {subsection}{\numberline {1.3.3}Berry curvature}{12}{subsection.1.3.3}%
+\contentsline {subsection}{\numberline {1.3.4}Example: spin-$\tfrac {1}{2}$ in a magnetic field}{13}{subsection.1.3.4}%
+\contentsline {section}{\numberline {1.4}Topological Semimetals}{13}{section.1.4}%
+\contentsline {subsection}{\numberline {1.4.1}Dirac materials}{14}{subsection.1.4.1}%
+\contentsline {subsection}{\numberline {1.4.2}Graphene}{15}{subsection.1.4.2}%
+\contentsline {subsection}{\numberline {1.4.3}Topological insulator boundaries}{18}{subsection.1.4.3}%
+\contentsline {subsection}{\numberline {1.4.4}Dirac and Weyl Semimetals}{19}{subsection.1.4.4}%
+\contentsline {subsection}{\numberline {1.4.5}Nodal-line semimetals}{19}{subsection.1.4.5}%
+\contentsline {chapter}{\numberline {2}Electronic transport in Topological Semimetals}{22}{chapter.2}%

@@ -1,0 +1,151 @@
+\documentclass[12pt,a4paper,reqno,openany]{book}
+\usepackage[headheight=20mm,top=25mm,inner=20mm,outer=20mm,centering]{geometry}%
+\pagestyle{plain}
+\usepackage{palatino}
+\usepackage[english]{babel}
+
+\usepackage{csquotes}
+\usepackage{amsfonts,mathrsfs}
+\usepackage{amssymb,stmaryrd,faktor}
+\usepackage[tbtags]{amsmath}
+\usepackage{graphicx,array}
+\usepackage[bookmarks=true,colorlinks=true,linkcolor=black,citecolor=black,urlcolor=black,bookmarksnumbered]{hyperref}
+\usepackage{dsfont}
+\usepackage{braket}
+\usepackage{mathtools} % for \curvearrowudrl
+\usepackage{tikz}
+\usetikzlibrary{decorations.markings}
+% \usepackage{stix2}
+
+\numberwithin{equation}{section} % equation numbering
+
+
+
+\usepackage[font=small]{caption}
+\usepackage{subcaption}
+\usepackage{bbm}
+
+
+% Page size
+% \textwidth 151mm
+%\textheight 245mm
+%\topmargin -40pt
+% \oddsidemargin +1.0cm
+% \evensidemargin +0.0cm
+%\linespread{1.3}
+
+%SubItems command
+\newcommand{\SubItem}[1]{
+    {\setlength\itemindent{15pt} \item[-] #1}
+}
+
+% Citations needed, Fact check, To be completed, improve
+\newcommand{\fc}{\textcolor{orange}{(Fact Check!)}}
+\newcommand{\cn}{\textcolor{red}{(Citations needed!)}}
+\newcommand{\tbc}{\textcolor{green}{(To be completed)}}
+\newcommand{\imp}{\textcolor{red}{(Improve)}}
+
+\newcommand{\ale}[1]{\textcolor{blue}{#1}}
+% Section or subsection fully complete and final
+\usepackage{fontawesome5}
+\newcommand{\done}{\faCheckSquare}
+
+% Some useful shortcut commands
+\newcommand{\bm}[1]{\mathbf{#1}}
+\newcommand{\bfs}[1]{\boldsymbol{#1}}
+\newcommand{\txt}[1]{\mathrm{#1}}
+\newcommand{\sty}[1]{\mathcal{#1}}
+% Subfigures style commands
+\newcommand{\subfigANDtitle}[2][.2\linewidth]{%
+  \begin{tabular}{@{}>{\centering\arraybackslash}p{#1}@{}} #2 \end{tabular}}
+
+
+\author{Aman Anand}
+\date{}
+
+\begin{document}
+% \emergencystretch 3em
+\sloppy
+
+\input{Chapters/titlepage}
+
+\newpage
+
+\section*{Declaration}
+I, Aman Anand, confirm that the work presented in this thesis is my own. Where information has been derived from other sources, I confirm that this has been indicated
+in the thesis.
+
+Throughout the course of this PhD, I have co-authored two published papers which became the basis of this thesis:
+
+\begin{itemize}
+
+    \item Anand, A., Egger, R. and De Martino, A. Magnetic Bloch bands and Weiss oscillations in Dirac mass superlattices. Phys. Rev. B  112, 235404 (2025). 
+    \href{https://link.aps.org/doi/10.1103/zwrf-dywf}{https://doi.org/10.1103/zwrf-dywf}
+    
+
+    \item Anand, A. and De Martino, A. Toroidal Fermi-surface geometry and phonon-limited transport in nodal-line semimetals. Phys. Rev. B 113, 235432 (2026).
+    \href{https://doi.org/10.1103/3tl2-n2qd}{https://doi.org/10.1103/3tl2-n2qd}
+\end{itemize}
+
+\section*{Abstract}
+This thesis explores... \tbc
+
+\tableofcontents
+
+{\listoffigures 
+\let\cleardoublepage\clearpage 
+\listoftables}
+
+\newpage
+
+\section*{Acknowledgements}
+
+
+
+\newpage
+
+
+
+\section{Plan}
+Thesis outline as discussed:
+\begin{enumerate}
+    \item \textbf{Intro to topological semimetals} (2 weeks)
+    \begin{itemize}
+        \item Start at TI
+        \item Topological band crossings
+        \item Models for: Graphene, Dirac-Weyl SM, NLS, tilted-NLS
+        \item DOS, thermodynamics, some transport signatures
+    \end{itemize}
+    \item \textbf{Transport in topological semimetals} (3 weeks)
+    \begin{itemize}
+        \item SM optical conductivity results
+        \item Boltzmann with magnetism, impurities, e-ph
+        \item Landauer-Buttiker (optional)
+    \end{itemize}
+    \item \textbf{Transport in Dirac mass superlattice} (1 week)
+    \item \textbf{Phonon-limited conductivity of NLS} (1 week)
+    \item \textbf{Optical conductivity of NLS} (6 weeks)
+    \item \textbf{Conclusions}
+\end{enumerate}
+
+
+My thesis idea:
+\begin{enumerate}
+    \item Berry phase in QM 
+    \item invariants of band crossing
+    \item Topo semimetal hamiltonians
+    \item \textbf{Appendix:} \begin{itemize}
+        \item Zero modes and anomalies in QFT
+        \item Transfer matrix method
+    \end{itemize}
+\end{enumerate}
+
+\input{Chapters/Introduction}
+\newpage
+
+\input{Chapters/Transport review}
+\newpage
+
+\bibliographystyle{unsrt}
+\bibliography{bib_file}
+\end{document}
