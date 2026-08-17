@@ -1,6 +1,6 @@
-PWD c:\Users\Asus\Desktop\AMAN\work\tex files\quotes
+PWD c:\Users\Asus\OneDrive\Desktop\AMAN\work\tex files\quotes
 INPUT C:\Users\Asus\AppData\Local\MiKTeX\miktex\data\le\pdftex\pdflatex.fmt
-INPUT c:\Users\Asus\Desktop\AMAN\work\tex files\quotes\quotes.tex
+INPUT c:\Users\Asus\OneDrive\Desktop\AMAN\work\tex files\quotes\quotes.tex
 OUTPUT quotes.log
 INPUT C:\Program Files\MiKTeX\tex\latex\base\article.cls
 INPUT C:\Program Files\MiKTeX\tex\latex\base\article.cls
